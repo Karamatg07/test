@@ -1,0 +1,38 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\source\\skelot\\private\\skelotrenderresources.cpp",
+        "ProvidedModule": "",
+        "PCH": "f:\\ueprojects\\modtest\\intermediate\\build\\win64\\x64\\modtesteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_3.h.pch",
+        "Includes": [
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\skelot\\definitions.skelot.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\source\\skelot\\private\\skelotrenderresources.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\source\\skelot\\public\\skelotbase.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\source\\skelot\\public\\skelot.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\source\\skelot\\public\\skelotanimcollection.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\unifiedbuffer.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphresources.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\rhi\\public\\rhitransientresourceallocator.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphparameter.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphresources.inl",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\spanallocator.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\intermediate\\build\\win64\\unrealeditor\\inc\\skelot\\uht\\skelotanimcollection.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\renderer\\public\\meshdrawshaderbindings.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\rendering\\skeletalmeshrenderdata.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\rendering\\skeletalmeshlodrenderdata.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\rendering\\multisizeindexcontainer.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\rendering\\skeletalmeshvertexbuffer.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\rendering\\skeletalmeshduplicatedverticesbuffer.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\rendering\\skeletalmeshvertexclothbuffer.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\rendering\\morphtargetvertexinfobuffers.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\rendering\\skeletalmeshhalfedgebuffer.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\renderer\\public\\meshmaterialshader.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\renderer\\public\\materialshader.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\source\\skelot\\private\\skelotprivateutils.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\core\\public\\misc\\spinlock.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\source\\skelot\\private\\skelotprivate.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

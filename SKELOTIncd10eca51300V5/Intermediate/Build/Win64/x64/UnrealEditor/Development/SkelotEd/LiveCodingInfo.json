@@ -1,0 +1,9 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.SkelotEd.gen.cpp.obj": [
+			"SkelotEd.init.gen.cpp.obj",
+			"SkelotThumbnailRenderer.gen.cpp.obj"
+		]
+	}
+}

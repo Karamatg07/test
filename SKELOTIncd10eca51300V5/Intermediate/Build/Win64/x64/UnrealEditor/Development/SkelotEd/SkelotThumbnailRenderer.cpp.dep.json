@@ -1,0 +1,40 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\source\\skeloted\\private\\skelotthumbnailrenderer.cpp",
+        "ProvidedModule": "",
+        "PCH": "f:\\ueprojects\\modtest\\intermediate\\build\\win64\\x64\\modtesteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_3.h.pch",
+        "Includes": [
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\skeloted\\definitions.skeloted.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\source\\skeloted\\private\\skelotthumbnailrenderer.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\editor\\unrealed\\public\\thumbnailhelpers.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\animation\\skeletalmeshactor.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\skeletalmeshactor.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\unrealed\\uht\\thumbnailhelpers.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\editor\\unrealed\\classes\\thumbnailrendering\\defaultsizedthumbnailrenderer.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\editor\\unrealed\\classes\\thumbnailrendering\\thumbnailrenderer.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\unrealed\\uht\\thumbnailrenderer.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\unrealed\\uht\\defaultsizedthumbnailrenderer.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\editor\\unrealed\\classes\\thumbnailrendering\\skeletonthumbnailrenderer.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\unrealed\\uht\\skeletonthumbnailrenderer.generated.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\intermediate\\build\\win64\\unrealeditor\\inc\\skeloted\\uht\\skelotthumbnailrenderer.generated.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\source\\skelot\\public\\skelotanimcollection.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\source\\skelot\\public\\skelotbase.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\unifiedbuffer.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphresources.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\rhi\\public\\rhitransientresourceallocator.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphparameter.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphresources.inl",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\spanallocator.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\intermediate\\build\\win64\\unrealeditor\\inc\\skelot\\uht\\skelotanimcollection.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\slate\\slatetextures.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\slatecore\\public\\textures\\slateupdatabletexture.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\editor\\unrealed\\classes\\thumbnailrendering\\thumbnailmanager.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\unrealed\\uht\\thumbnailmanager.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\canvastypes.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\canvastypes.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

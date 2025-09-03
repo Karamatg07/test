@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\skeloted\\permoduleinline.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "f:\\ueprojects\\modtest\\intermediate\\build\\win64\\x64\\modtesteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_3.h.pch",
+        "Includes": [
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\skeloted\\definitions.skeloted.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,37 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.Skelot.cpp.obj": [
+			"Skelot.init.gen.cpp.obj",
+			"SkelotAnimNotify.gen.cpp.obj",
+			"SkelotBaseBP.gen.cpp.obj",
+			"SkelotCharacter.gen.cpp.obj",
+			"SkelotClusterComponent.gen.cpp.obj",
+			"SkelotCommandlet.gen.cpp.obj",
+			"SkelotInstanceComponent.gen.cpp.obj",
+			"SkelotSettings.gen.cpp.obj",
+			"SkelotSubsystem.gen.cpp.obj",
+			"SkelotWorld.gen.cpp.obj",
+			"SkelotWorldBase.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"Skelot.cpp.obj",
+			"SkelotAnimCollection.cpp.obj",
+			"SkelotAnimNotify.cpp.obj",
+			"SkelotBase.cpp.obj",
+			"SkelotCharacter.cpp.obj",
+			"SkelotClusterComponent.cpp.obj",
+			"SkelotCommandlet.cpp.obj",
+			"SkelotInstanceComponent.cpp.obj",
+			"SkelotObjectVersion.cpp.obj",
+			"SkelotPrimitiveProxy.cpp.obj",
+			"SkelotPrivate.cpp.obj",
+			"SkelotPrivateUtils.cpp.obj",
+			"SkelotRenderResources.cpp.obj",
+			"SkelotSettings.cpp.obj",
+			"SkelotSubsystem.cpp.obj",
+			"SkelotUtils.cpp.obj",
+			"SkelotWorld.cpp.obj",
+			"SkelotWorldBase.cpp.obj"
+		]
+	}
+}

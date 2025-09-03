@@ -1,0 +1,15 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-SkelotEd.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"F:/UEProjects/ModTest/Intermediate/Build/Win64/x64/ModTestEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_3.h.obj"
+"F:/UEProjects/ModTest/Plugins/SKELOTIncd10eca51300V5/Intermediate/Build/Win64/x64/UnrealEditor/Development/SkelotEd/Module.SkelotEd.gen.cpp.obj"
+"F:/UEProjects/ModTest/Plugins/SKELOTIncd10eca51300V5/Intermediate/Build/Win64/x64/UnrealEditor/Development/SkelotEd/SkelotEd.cpp.obj"
+"F:/UEProjects/ModTest/Plugins/SKELOTIncd10eca51300V5/Intermediate/Build/Win64/x64/UnrealEditor/Development/SkelotEd/SkelotThumbnailRenderer.cpp.obj"
+"F:/UEProjects/ModTest/Plugins/SKELOTIncd10eca51300V5/Intermediate/Build/Win64/x64/UnrealEditor/Development/SkelotEd/PerModuleInline.gen.cpp.obj"
+"F:/UEProjects/ModTest/Plugins/SKELOTIncd10eca51300V5/Intermediate/Build/Win64/x64/UnrealEditor/Development/SkelotEd/Default.rc2.res"
+/OUT:"F:/UEProjects/ModTest/Plugins/SKELOTIncd10eca51300V5/Intermediate/Build/Win64/x64/UnrealEditor/Development/SkelotEd/UnrealEditor-SkelotEd.lib"
