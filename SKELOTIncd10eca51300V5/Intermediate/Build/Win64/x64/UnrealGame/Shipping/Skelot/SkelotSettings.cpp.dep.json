@@ -1,0 +1,17 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\source\\skelot\\private\\skelotsettings.cpp",
+        "ProvidedModule": "",
+        "PCH": "f:\\ueprojects\\modtest\\intermediate\\build\\win64\\x64\\modtest\\shipping\\engine\\sharedpch.engine.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\intermediate\\build\\win64\\x64\\unrealgame\\shipping\\skelot\\definitions.skelot.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\source\\skelot\\public\\skelotsettings.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\developersettings\\public\\engine\\developersettingsbackedbycvars.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\developersettings\\uht\\developersettingsbackedbycvars.generated.h",
+            "f:\\ueprojects\\modtest\\plugins\\skelotincd10eca51300v5\\intermediate\\build\\win64\\unrealgame\\inc\\skelot\\uht\\skelotsettings.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
